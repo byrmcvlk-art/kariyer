@@ -8,10 +8,12 @@
   :root {
     --bg:#f6f7f9; --card:#fff; --text:#1c2430; --muted:#6a7482; --line:#e3e6ea;
     --accent:#0b3d7a; --new:#d9480f; --newbg:#fff4e6; --hit:#fff3a3;
+    --lise:#1b7a3d; --lisebg:#e9f7ef;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg:#12161c; --card:#1b212a; --text:#e8ecf1; --muted:#98a2b0; --line:#2a323d;
-            --accent:#6aa8ff; --new:#ff9a5c; --newbg:#2a2018; --hit:#5a4d00; }
+            --accent:#6aa8ff; --new:#ff9a5c; --newbg:#2a2018; --hit:#5a4d00;
+            --lise:#5fd18a; --lisebg:#16281d; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text);
@@ -21,7 +23,7 @@
   .meta { color:var(--muted); font-size:.9rem; margin-bottom:12px; }
   .warn { background:var(--newbg); color:var(--new); border:1px solid var(--new);
           padding:8px 12px; border-radius:8px; margin-bottom:12px; font-size:.9rem; }
-  .bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px 14px; margin-bottom:12px; align-items:center; }
   .bar input[type=search] { flex:1 1 220px; padding:10px 12px; border-radius:8px;
          border:1px solid var(--line); background:var(--card); color:var(--text); font-size:1rem; }
   button { padding:10px 14px; border-radius:8px; border:1px solid var(--line);
@@ -29,15 +31,26 @@
   button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
   @media (prefers-color-scheme: dark) { button.primary { color:#0b1220; } }
   label.chk { display:flex; align-items:center; gap:6px; font-size:.9rem; color:var(--muted); }
+  label.chk.strong { color:var(--lise); font-weight:600; }
   .count { font-size:.9rem; color:var(--muted); margin:4px 0 8px; }
-  .item { display:block; background:var(--card); border:1px solid var(--line);
-          border-radius:10px; padding:12px 14px; margin-bottom:8px; color:inherit; text-decoration:none; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:10px;
+          padding:12px 14px; margin-bottom:8px; }
   .item.new { border-color:var(--new); background:var(--newbg); }
-  .item:hover { border-color:var(--accent); }
+  .item.expired { opacity:.6; }
   .title { font-weight:600; }
+  .title a { color:inherit; text-decoration:none; }
+  .title a:hover { text-decoration:underline; color:var(--accent); }
   .sub { color:var(--muted); font-size:.85rem; margin-top:4px; display:flex; flex-wrap:wrap; gap:4px 12px; }
+  .sub .due { font-weight:600; color:var(--text); }
+  .sub .due.soon { color:var(--new); }
   .badge { background:var(--new); color:#fff; font-size:.72rem; font-weight:700;
            padding:2px 7px; border-radius:99px; margin-right:6px; vertical-align:middle; }
+  .pos { margin-top:8px; padding:8px 10px; background:var(--lisebg); border-radius:8px;
+         border-left:3px solid var(--lise); font-size:.88rem; }
+  .pos .ph { color:var(--lise); font-weight:700; font-size:.78rem; margin-bottom:2px; }
+  .pos div.row { margin:2px 0; }
+  .pos .lv { color:var(--muted); font-size:.8rem; }
+  .unk { margin-top:6px; font-size:.82rem; color:var(--muted); font-style:italic; }
   mark { background:var(--hit); color:inherit; padding:0 1px; border-radius:2px; }
   .empty { text-align:center; color:var(--muted); padding:32px 0; }
   .note { color:var(--muted); font-size:.8rem; margin-top:16px; }
@@ -50,10 +63,11 @@
   <div class="warn" id="stale" hidden></div>
 
   <div class="bar">
-    <input type="search" id="kw" placeholder="Anahtar kelimeler (virgülle): bilişim, mühendis…" aria-label="Anahtar kelimeler">
+    <input type="search" id="kw" placeholder="Anahtar kelimeler (virgülle): şoför, bilişim…" aria-label="Anahtar kelimeler">
     <button class="primary" id="markAll">Hepsini gördüm</button>
   </div>
   <div class="bar">
+    <label class="chk strong"><input type="checkbox" id="onlyLise"> Sadece lise düzeyi pozisyon olanlar</label>
     <label class="chk"><input type="checkbox" id="onlyNew"> Sadece yeniler</label>
     <label class="chk"><input type="checkbox" id="onlyHit"> Sadece anahtar kelimeye uyanlar</label>
   </div>
@@ -63,8 +77,8 @@
 
   <div class="note">
     "Yeni", bu tarayıcıda "Hepsini gördüm" dediğinizden sonra eklenen ilanlardır.
-    Veri yaklaşık 30 dakikada bir güncellenir. Son başvuru tarihi RSS'te bulunmadığı için
-    gösterilmez, ilan sayfasında görürsünüz.
+    Veri yaklaşık 30 dakikada bir güncellenir. Eğitim düzeyi, ilandaki pozisyonların "Özel Şartlar"
+    metninden otomatik okunur; karar vermeden önce ilan metnini mutlaka kontrol edin.
   </div>
 </div>
 
@@ -72,27 +86,36 @@
 (function () {
   var SEEN_KEY = "kk_seen_guids";
   var KW_KEY = "kk_keywords";
+  var LISE_KEY = "kk_only_lise";
   var items = [];
-  var seen = null;          // Set veya null (ilk ziyaret)
+  var seen = null;
 
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
   function trLower(s) { return s.replace(/İ/g, "i").replace(/I/g, "ı").toLowerCase(); }
-  function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
   function keywords() {
     return document.getElementById("kw").value.split(",")
       .map(function (k) { return trLower(k.trim()); })
       .filter(Boolean);
   }
+  function posTitles(it) {
+    return (it.pozisyonlar || []).map(function (p) { return p.baslik; }).join(" ");
+  }
   function isHit(it, kws) {
     if (!kws.length) return false;
-    var h = trLower(it.title + " " + it.category);
+    var h = trLower(it.title + " " + it.category + " " + posTitles(it));
     return kws.some(function (k) { return h.indexOf(k) !== -1; });
   }
+  function hasLise(it) { return it.detay_ok === true && (it.lise_sayisi || 0) > 0; }
+  function unknownEdu(it) { return it.detay_ok !== true; }
+
   function fmt(d) {
     return d.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  }
+  function fmtDay(d) {
+    return d.toLocaleDateString("tr-TR", { day: "numeric", month: "long", weekday: "long" });
   }
   function ago(ms) {
     var m = Math.round(ms / 60000);
@@ -123,31 +146,64 @@
     el.appendChild(document.createTextNode(text.slice(pos)));
   }
 
+  function posLine(p, kws) {
+    var row = document.createElement("div");
+    row.className = "row";
+    var t = document.createElement("span");
+    highlight(t, p.baslik, kws);
+    row.appendChild(t);
+
+    var bits = [];
+    if (p.kontenjan > 0) bits.push(p.kontenjan + " kadro");
+    if (p.iller && p.iller.length) {
+      bits.push(p.iller.length <= 3 ? p.iller.join(", ") : p.iller.length + " il");
+    }
+    var lv = document.createElement("span");
+    lv.className = "lv";
+    var txt = bits.length ? " — " + bits.join(" · ") : "";
+    if (p.egitim && p.egitim.length > 1) txt += " · aranan düzey: " + p.egitim.join(" / ");
+    lv.textContent = txt;
+    row.appendChild(lv);
+    return row;
+  }
+
   function render() {
     var kws = keywords();
+    var onlyLise = document.getElementById("onlyLise").checked;
     var onlyNew = document.getElementById("onlyNew").checked;
     var onlyHit = document.getElementById("onlyHit").checked;
     var list = document.getElementById("list");
     list.textContent = "";
+    var now = Date.now();
 
     var rows = items.map(function (it) {
-      return { it: it, isNew: seen ? !seen.has(it.guid) : false, hit: isHit(it, kws) };
+      var bit = it.bit ? new Date(it.bit) : null;
+      if (bit && isNaN(bit)) bit = null;
+      return { it: it, isNew: seen ? !seen.has(it.guid) : false, hit: isHit(it, kws),
+               lise: hasLise(it), unk: unknownEdu(it), bit: bit,
+               expired: !!(bit && bit.getTime() < now) };
     });
     rows.sort(function (a, b) {
+      if (a.expired !== b.expired) return a.expired ? 1 : -1;
       if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
       if (a.hit !== b.hit) return a.hit ? -1 : 1;
       return new Date(b.it.first_seen) - new Date(a.it.first_seen);
     });
 
     var shown = rows.filter(function (r) {
-      return (!onlyNew || r.isNew) && (!onlyHit || r.hit);
+      if (onlyLise && !(r.lise || r.unk)) return false;   // şartı okunamayanları kaçırma
+      if (onlyNew && !r.isNew) return false;
+      if (onlyHit && !r.hit) return false;
+      return true;
     });
 
     var newCount = rows.filter(function (r) { return r.isNew; }).length;
-    var hitCount = rows.filter(function (r) { return r.hit; }).length;
+    var liseCount = rows.filter(function (r) { return r.lise; }).length;
+    var unkCount = rows.filter(function (r) { return r.unk; }).length;
     document.getElementById("count").textContent =
-      shown.length + " ilan gösteriliyor · " + newCount + " yeni" +
-      (kws.length ? " · " + hitCount + " anahtar kelimeye uyuyor" : "");
+      shown.length + " ilan gösteriliyor · " + newCount + " yeni · " + liseCount +
+      " ilanda lise düzeyi pozisyon var" +
+      (unkCount ? " · " + unkCount + " ilanın eğitim şartı okunamadı" : "");
     document.title = (newCount ? "(" + newCount + ") " : "") + "Kariyer Kapısı İlan Takibi";
 
     if (!shown.length) {
@@ -159,11 +215,8 @@
     }
 
     shown.forEach(function (r) {
-      var a = document.createElement("a");
-      a.className = "item" + (r.isNew ? " new" : "");
-      a.href = r.it.link;
-      a.target = "_blank";
-      a.rel = "noopener";
+      var card = document.createElement("div");
+      card.className = "item" + (r.isNew ? " new" : "") + (r.expired ? " expired" : "");
 
       var t = document.createElement("div");
       t.className = "title";
@@ -173,26 +226,54 @@
         b.textContent = "YENİ";
         t.appendChild(b);
       }
-      var span = document.createElement("span");
-      highlight(span, r.it.title, kws);
-      t.appendChild(span);
-      a.appendChild(t);
+      var a = document.createElement("a");
+      a.href = r.it.link;
+      a.target = "_blank";
+      a.rel = "noopener";
+      highlight(a, r.it.title, kws);
+      t.appendChild(a);
+      card.appendChild(t);
 
       var s = document.createElement("div");
       s.className = "sub";
-      var parts = [];
-      if (r.it.category) parts.push(r.it.category);
-      var pub = new Date(r.it.pubDate);
-      if (!isNaN(pub)) parts.push("Yayın: " + fmt(pub));
-      var fs = new Date(r.it.first_seen);
-      if (!isNaN(fs)) parts.push("Sisteme düştü: " + ago(Date.now() - fs));
-      parts.forEach(function (p) {
+      function addSub(text, cls) {
         var x = document.createElement("span");
-        x.textContent = p;
+        if (cls) x.className = cls;
+        x.textContent = text;
         s.appendChild(x);
-      });
-      a.appendChild(s);
-      list.appendChild(a);
+      }
+      if (r.bit) {
+        var days = Math.ceil((r.bit.getTime() - now) / 86400000);
+        var due = "Son başvuru: " + fmtDay(r.bit);
+        if (r.expired) due += " (süresi doldu)";
+        else if (days <= 1) due += " (bugün/yarın!)";
+        else due += " (" + days + " gün kaldı)";
+        addSub(due, "due" + (!r.expired && days <= 2 ? " soon" : ""));
+      }
+      if (r.it.category) addSub(r.it.category);
+      var pub = new Date(r.it.pubDate);
+      if (!isNaN(pub)) addSub("Yayın: " + fmt(pub));
+      var fs = new Date(r.it.first_seen);
+      if (!isNaN(fs)) addSub("Sisteme düştü: " + ago(now - fs));
+      card.appendChild(s);
+
+      if (r.lise) {
+        var box = document.createElement("div");
+        box.className = "pos";
+        var ph = document.createElement("div");
+        ph.className = "ph";
+        ph.textContent = "LİSE DÜZEYİ POZİSYONLAR";
+        box.appendChild(ph);
+        (r.it.pozisyonlar || []).filter(function (p) { return p.lise; })
+          .forEach(function (p) { box.appendChild(posLine(p, kws)); });
+        card.appendChild(box);
+      } else if (r.unk) {
+        var u = document.createElement("div");
+        u.className = "unk";
+        u.textContent = "Eğitim şartı okunamadı, ilanı açıp kontrol edin.";
+        card.appendChild(u);
+      }
+      list.appendChild(card);
     });
   }
 
@@ -204,18 +285,17 @@
         var upd = new Date(d.updated);
 
         var raw = lsGet(SEEN_KEY);
+        var meta = "";
         if (raw === null) {
-          // İlk ziyaret: mevcut ilanlar yeni sayılmasın.
           seen = new Set(items.map(function (i) { return i.guid; }));
           lsSet(SEEN_KEY, JSON.stringify(Array.from(seen)));
-          document.getElementById("meta").textContent =
-            "İlk ziyaret: mevcut " + items.length + " ilan görülmüş sayıldı, bundan sonra eklenenler 'YENİ' olarak işaretlenecek. ";
+          meta = "İlk ziyaret: mevcut " + items.length +
+                 " ilan görülmüş sayıldı, bundan sonra eklenenler 'YENİ' olarak işaretlenecek. ";
         } else {
           try { seen = new Set(JSON.parse(raw)); } catch (e) { seen = new Set(); }
-          document.getElementById("meta").textContent = "";
         }
-        document.getElementById("meta").textContent +=
-          "Son veri güncellemesi: " + fmt(upd) + " (" + ago(Date.now() - upd) + ")";
+        document.getElementById("meta").textContent =
+          meta + "Son veri güncellemesi: " + fmt(upd) + " (" + ago(Date.now() - upd) + ")";
 
         var stale = document.getElementById("stale");
         if (Date.now() - upd > 3 * 3600 * 1000) {
@@ -225,13 +305,19 @@
         render();
       })
       .catch(function () {
-        document.getElementById("meta").textContent = "data.json okunamadı. İlk Actions çalışması henüz tamamlanmamış olabilir.";
+        document.getElementById("meta").textContent =
+          "data.json okunamadı. İlk Actions çalışması henüz tamamlanmamış olabilir.";
       });
   }
 
   var kwEl = document.getElementById("kw");
   kwEl.value = lsGet(KW_KEY) || "";
   kwEl.addEventListener("input", function () { lsSet(KW_KEY, kwEl.value); render(); });
+
+  var liseEl = document.getElementById("onlyLise");
+  liseEl.checked = lsGet(LISE_KEY) === "1";
+  liseEl.addEventListener("change", function () { lsSet(LISE_KEY, liseEl.checked ? "1" : "0"); render(); });
+
   document.getElementById("onlyNew").addEventListener("change", render);
   document.getElementById("onlyHit").addEventListener("change", render);
   document.getElementById("markAll").addEventListener("click", function () {
@@ -240,7 +326,7 @@
     render();
   });
   document.addEventListener("visibilitychange", function () {
-    if (!document.hidden) load();   // sekmeye dönünce veriyi tazele
+    if (!document.hidden) load();
   });
 
   load();
