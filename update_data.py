@@ -157,7 +157,7 @@ def egitim_duzeyleri(ozel: str):
         t = re.sub(r"ön\s?lisans", " ", t)
     if "lisans" in t:
         levels.add("lisans")
-    if re.search(r"(?<![a-zçğıöşü])lise|ortaöğretim", t):
+    if re.search(r"(?<![a-zçğıöşü])lise|orta\s*[oö][gğ]retim", t):
         levels.add("lise")
     if re.search(r"ilköğretim|ilkokul|ortaokul", t):
         levels.add("ilk/ortaokul")
