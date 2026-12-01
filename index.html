@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kariyer Kapısı İlan Takibi</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#fff; --text:#1c2430; --muted:#6a7482; --line:#e3e6ea;
+    --accent:#0b3d7a; --new:#d9480f; --newbg:#fff4e6; --hit:#fff3a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12161c; --card:#1b212a; --text:#e8ecf1; --muted:#98a2b0; --line:#2a323d;
+            --accent:#6aa8ff; --new:#ff9a5c; --newbg:#2a2018; --hit:#5a4d00; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; padding:16px; }
+  h1 { font-size:1.3rem; margin:8px 0 4px; }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:12px; }
+  .warn { background:var(--newbg); color:var(--new); border:1px solid var(--new);
+          padding:8px 12px; border-radius:8px; margin-bottom:12px; font-size:.9rem; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .bar input[type=search] { flex:1 1 220px; padding:10px 12px; border-radius:8px;
+         border:1px solid var(--line); background:var(--card); color:var(--text); font-size:1rem; }
+  button { padding:10px 14px; border-radius:8px; border:1px solid var(--line);
+           background:var(--card); color:var(--text); font-size:.95rem; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  @media (prefers-color-scheme: dark) { button.primary { color:#0b1220; } }
+  label.chk { display:flex; align-items:center; gap:6px; font-size:.9rem; color:var(--muted); }
+  .count { font-size:.9rem; color:var(--muted); margin:4px 0 8px; }
+  .item { display:block; background:var(--card); border:1px solid var(--line);
+          border-radius:10px; padding:12px 14px; margin-bottom:8px; color:inherit; text-decoration:none; }
+  .item.new { border-color:var(--new); background:var(--newbg); }
+  .item:hover { border-color:var(--accent); }
+  .title { font-weight:600; }
+  .sub { color:var(--muted); font-size:.85rem; margin-top:4px; display:flex; flex-wrap:wrap; gap:4px 12px; }
+  .badge { background:var(--new); color:#fff; font-size:.72rem; font-weight:700;
+           padding:2px 7px; border-radius:99px; margin-right:6px; vertical-align:middle; }
+  mark { background:var(--hit); color:inherit; padding:0 1px; border-radius:2px; }
+  .empty { text-align:center; color:var(--muted); padding:32px 0; }
+  .note { color:var(--muted); font-size:.8rem; margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Kariyer Kapısı İlan Takibi</h1>
+  <div class="meta" id="meta">Yükleniyor…</div>
+  <div class="warn" id="stale" hidden></div>
+
+  <div class="bar">
+    <input type="search" id="kw" placeholder="Anahtar kelimeler (virgülle): bilişim, mühendis…" aria-label="Anahtar kelimeler">
+    <button class="primary" id="markAll">Hepsini gördüm</button>
+  </div>
+  <div class="bar">
+    <label class="chk"><input type="checkbox" id="onlyNew"> Sadece yeniler</label>
+    <label class="chk"><input type="checkbox" id="onlyHit"> Sadece anahtar kelimeye uyanlar</label>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <div class="note">
+    "Yeni", bu tarayıcıda "Hepsini gördüm" dediğinizden sonra eklenen ilanlardır.
+    Veri yaklaşık 30 dakikada bir güncellenir. Son başvuru tarihi RSS'te bulunmadığı için
+    gösterilmez, ilan sayfasında görürsünüz.
+  </div>
+</div>
+
+<script>
+(function () {
+  var SEEN_KEY = "kk_seen_guids";
+  var KW_KEY = "kk_keywords";
+  var items = [];
+  var seen = null;          // Set veya null (ilk ziyaret)
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  function trLower(s) { return s.replace(/İ/g, "i").replace(/I/g, "ı").toLowerCase(); }
+  function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  function keywords() {
+    return document.getElementById("kw").value.split(",")
+      .map(function (k) { return trLower(k.trim()); })
+      .filter(Boolean);
+  }
+  function isHit(it, kws) {
+    if (!kws.length) return false;
+    var h = trLower(it.title + " " + it.category);
+    return kws.some(function (k) { return h.indexOf(k) !== -1; });
+  }
+  function fmt(d) {
+    return d.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+  }
+  function ago(ms) {
+    var m = Math.round(ms / 60000);
+    if (m < 1) return "az önce";
+    if (m < 60) return m + " dk önce";
+    var h = Math.floor(m / 60);
+    if (h < 24) return h + " saat önce";
+    return Math.floor(h / 24) + " gün önce";
+  }
+
+  function highlight(el, text, kws) {
+    if (!kws.length) { el.textContent = text; return; }
+    var lower = trLower(text), marks = [];
+    kws.forEach(function (k) {
+      var from = 0, i;
+      while ((i = lower.indexOf(k, from)) !== -1) { marks.push([i, i + k.length]); from = i + k.length; }
+    });
+    marks.sort(function (a, b) { return a[0] - b[0]; });
+    var pos = 0;
+    marks.forEach(function (r) {
+      if (r[0] < pos) return;
+      el.appendChild(document.createTextNode(text.slice(pos, r[0])));
+      var m = document.createElement("mark");
+      m.textContent = text.slice(r[0], r[1]);
+      el.appendChild(m);
+      pos = r[1];
+    });
+    el.appendChild(document.createTextNode(text.slice(pos)));
+  }
+
+  function render() {
+    var kws = keywords();
+    var onlyNew = document.getElementById("onlyNew").checked;
+    var onlyHit = document.getElementById("onlyHit").checked;
+    var list = document.getElementById("list");
+    list.textContent = "";
+
+    var rows = items.map(function (it) {
+      return { it: it, isNew: seen ? !seen.has(it.guid) : false, hit: isHit(it, kws) };
+    });
+    rows.sort(function (a, b) {
+      if (a.isNew !== b.isNew) return a.isNew ? -1 : 1;
+      if (a.hit !== b.hit) return a.hit ? -1 : 1;
+      return new Date(b.it.first_seen) - new Date(a.it.first_seen);
+    });
+
+    var shown = rows.filter(function (r) {
+      return (!onlyNew || r.isNew) && (!onlyHit || r.hit);
+    });
+
+    var newCount = rows.filter(function (r) { return r.isNew; }).length;
+    var hitCount = rows.filter(function (r) { return r.hit; }).length;
+    document.getElementById("count").textContent =
+      shown.length + " ilan gösteriliyor · " + newCount + " yeni" +
+      (kws.length ? " · " + hitCount + " anahtar kelimeye uyuyor" : "");
+    document.title = (newCount ? "(" + newCount + ") " : "") + "Kariyer Kapısı İlan Takibi";
+
+    if (!shown.length) {
+      var e = document.createElement("div");
+      e.className = "empty";
+      e.textContent = "Gösterilecek ilan yok.";
+      list.appendChild(e);
+      return;
+    }
+
+    shown.forEach(function (r) {
+      var a = document.createElement("a");
+      a.className = "item" + (r.isNew ? " new" : "");
+      a.href = r.it.link;
+      a.target = "_blank";
+      a.rel = "noopener";
+
+      var t = document.createElement("div");
+      t.className = "title";
+      if (r.isNew) {
+        var b = document.createElement("span");
+        b.className = "badge";
+        b.textContent = "YENİ";
+        t.appendChild(b);
+      }
+      var span = document.createElement("span");
+      highlight(span, r.it.title, kws);
+      t.appendChild(span);
+      a.appendChild(t);
+
+      var s = document.createElement("div");
+      s.className = "sub";
+      var parts = [];
+      if (r.it.category) parts.push(r.it.category);
+      var pub = new Date(r.it.pubDate);
+      if (!isNaN(pub)) parts.push("Yayın: " + fmt(pub));
+      var fs = new Date(r.it.first_seen);
+      if (!isNaN(fs)) parts.push("Sisteme düştü: " + ago(Date.now() - fs));
+      parts.forEach(function (p) {
+        var x = document.createElement("span");
+        x.textContent = p;
+        s.appendChild(x);
+      });
+      a.appendChild(s);
+      list.appendChild(a);
+    });
+  }
+
+  function load() {
+    fetch("data.json?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        items = d.items || [];
+        var upd = new Date(d.updated);
+
+        var raw = lsGet(SEEN_KEY);
+        if (raw === null) {
+          // İlk ziyaret: mevcut ilanlar yeni sayılmasın.
+          seen = new Set(items.map(function (i) { return i.guid; }));
+          lsSet(SEEN_KEY, JSON.stringify(Array.from(seen)));
+          document.getElementById("meta").textContent =
+            "İlk ziyaret: mevcut " + items.length + " ilan görülmüş sayıldı, bundan sonra eklenenler 'YENİ' olarak işaretlenecek. ";
+        } else {
+          try { seen = new Set(JSON.parse(raw)); } catch (e) { seen = new Set(); }
+          document.getElementById("meta").textContent = "";
+        }
+        document.getElementById("meta").textContent +=
+          "Son veri güncellemesi: " + fmt(upd) + " (" + ago(Date.now() - upd) + ")";
+
+        var stale = document.getElementById("stale");
+        if (Date.now() - upd > 3 * 3600 * 1000) {
+          stale.hidden = false;
+          stale.textContent = "Veri 3 saatten eski. GitHub Actions çalışmıyor olabilir, repoda Actions sekmesini kontrol edin.";
+        }
+        render();
+      })
+      .catch(function () {
+        document.getElementById("meta").textContent = "data.json okunamadı. İlk Actions çalışması henüz tamamlanmamış olabilir.";
+      });
+  }
+
+  var kwEl = document.getElementById("kw");
+  kwEl.value = lsGet(KW_KEY) || "";
+  kwEl.addEventListener("input", function () { lsSet(KW_KEY, kwEl.value); render(); });
+  document.getElementById("onlyNew").addEventListener("change", render);
+  document.getElementById("onlyHit").addEventListener("change", render);
+  document.getElementById("markAll").addEventListener("click", function () {
+    seen = new Set(items.map(function (i) { return i.guid; }));
+    lsSet(SEEN_KEY, JSON.stringify(Array.from(seen)));
+    render();
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) load();   // sekmeye dönünce veriyi tazele
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>
