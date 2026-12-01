@@ -1,1 +1,39 @@
+name: Kariyer Kapısı İlan Verisi
 
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # 30 dakikada bir (GitHub birkaç dakika geciktirebilir)
+  workflow_dispatch:          # Actions sekmesinden elle de çalıştırılabilir
+
+permissions:
+  contents: write             # data.json'u repoya geri yazmak için
+
+concurrency:
+  group: ilan-veri
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: RSS'i oku, data.json'u güncelle
+        env:
+          FEED_URL: ${{ vars.FEED_URL }}
+        run: python update_data.py
+
+      - name: data.json değiştiyse kaydet
+        run: |
+          if [ -n "$(git status --porcelain data.json)" ]; then
+            git config user.name "ilan-takip-bot"
+            git config user.email "ilan-takip-bot@users.noreply.github.com"
+            git add data.json
+            git commit -m "data.json güncellendi"
+            git pull --rebase
+            git push
+          fi
