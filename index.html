@@ -51,6 +51,21 @@
   .pos div.row { margin:2px 0; }
   .pos .lv { color:var(--muted); font-size:.8rem; }
   .unk { margin-top:6px; font-size:.82rem; color:var(--muted); font-style:italic; }
+  .alerts { margin-bottom:12px; }
+  .agroup { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent);
+            border-radius:10px; padding:10px 14px; margin-bottom:8px; font-size:.9rem; }
+  .agroup.a-soon { border-left-color:var(--new); background:var(--newbg); }
+  .agroup.a-start { border-left-color:var(--lise); }
+  .agroup .ah { font-weight:700; margin-bottom:4px; }
+  .agroup.a-soon .ah { color:var(--new); }
+  .agroup.a-start .ah { color:var(--lise); }
+  .agroup .ar { margin:3px 0; }
+  .agroup .ar a { color:inherit; }
+  .agroup .ar .when { color:var(--muted); }
+  .agroup .more { color:var(--muted); font-size:.82rem; margin-top:2px; }
+  .badge.b-start { background:var(--lise); }
+  .badge.b-up { background:var(--accent); }
+  .badge.b-urgent { background:#c92a2a; }
   mark { background:var(--hit); color:inherit; padding:0 1px; border-radius:2px; }
   .empty { text-align:center; color:var(--muted); padding:32px 0; }
   .note { color:var(--muted); font-size:.8rem; margin-top:16px; }
@@ -72,6 +87,7 @@
     <label class="chk"><input type="checkbox" id="onlyHit"> Sadece anahtar kelimeye uyanlar</label>
   </div>
 
+  <div class="alerts" id="alerts"></div>
   <div class="count" id="count"></div>
   <div id="list"></div>
 
@@ -146,6 +162,83 @@
     el.appendChild(document.createTextNode(text.slice(pos)));
   }
 
+  var HOUR = 3600000;
+
+  function toDate(s) {
+    if (!s) return null;
+    var d = new Date(s);
+    return isNaN(d) ? null : d;
+  }
+  // Başvuru durumu: yeni başladı (48 saat), henüz başlamadı, süresi yaklaşıyor (72 saat), çok acil (24 saat)
+  function status(r, now) {
+    var s = { started: false, upcoming: false, soon: false, urgent: false };
+    if (r.expired) return s;
+    if (r.bas && r.bas.getTime() > now) { s.upcoming = true; return s; }
+    if (r.bas && now - r.bas.getTime() <= 48 * HOUR) s.started = true;
+    if (r.bit) {
+      var left = r.bit.getTime() - now;
+      if (left <= 72 * HOUR) s.soon = true;
+      if (left <= 24 * HOUR) s.urgent = true;
+    }
+    return s;
+  }
+  function leftText(ms) {
+    var h = ms / HOUR;
+    if (h < 1) return "1 saatten az kaldı";
+    if (h < 48) return Math.floor(h) + " saat kaldı";
+    return Math.ceil(ms / (24 * HOUR)) + " gün kaldı";
+  }
+
+  function renderAlerts(rows, now) {
+    var box = document.getElementById("alerts");
+    box.textContent = "";
+    var groups = [
+      { key: "soon", cls: "a-soon", title: "Süresi yaklaşanlar (3 gün içinde bitiyor)",
+        sort: function (a, b) { return a.bit - b.bit; },
+        when: function (r) { return leftText(r.bit.getTime() - now) + " · " + fmt(r.bit); } },
+      { key: "started", cls: "a-start", title: "Başvurusu yeni başlayanlar (son 2 gün)",
+        sort: function (a, b) { return b.bas - a.bas; },
+        when: function (r) { return "başvuru " + ago(now - r.bas.getTime()) + " başladı"; } },
+      { key: "upcoming", cls: "a-up", title: "Başvurusu yakında başlayacaklar",
+        sort: function (a, b) { return a.bas - b.bas; },
+        when: function (r) { return "başlıyor: " + fmt(r.bas); } }
+    ];
+    var MAX = 8;
+    groups.forEach(function (g) {
+      var list = rows.filter(function (r) { return r.st[g.key] && (g.key !== "soon" || r.bit); });
+      if (!list.length) return;
+      list.sort(g.sort);
+      var div = document.createElement("div");
+      div.className = "agroup " + g.cls;
+      var h = document.createElement("div");
+      h.className = "ah";
+      h.textContent = g.title + " · " + list.length;
+      div.appendChild(h);
+      list.slice(0, MAX).forEach(function (r) {
+        var row = document.createElement("div");
+        row.className = "ar";
+        var a = document.createElement("a");
+        a.href = r.it.link;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = r.it.title;
+        row.appendChild(a);
+        var w = document.createElement("span");
+        w.className = "when";
+        w.textContent = " — " + g.when(r);
+        row.appendChild(w);
+        div.appendChild(row);
+      });
+      if (list.length > MAX) {
+        var m = document.createElement("div");
+        m.className = "more";
+        m.textContent = "… ve " + (list.length - MAX) + " ilan daha (aşağıdaki listede)";
+        div.appendChild(m);
+      }
+      box.appendChild(div);
+    });
+  }
+
   function posLine(p, kws) {
     var row = document.createElement("div");
     row.className = "row";
@@ -177,11 +270,13 @@
     var now = Date.now();
 
     var rows = items.map(function (it) {
-      var bit = it.bit ? new Date(it.bit) : null;
-      if (bit && isNaN(bit)) bit = null;
-      return { it: it, isNew: seen ? !seen.has(it.guid) : false, hit: isHit(it, kws),
-               lise: hasLise(it), unk: unknownEdu(it), bit: bit,
-               expired: !!(bit && bit.getTime() < now) };
+      var bit = toDate(it.bit);
+      var bas = toDate(it.bas) || toDate(it.pubDate);   // RSS yayın tarihi = başvuru başlangıcı
+      var o = { it: it, isNew: seen ? !seen.has(it.guid) : false, hit: isHit(it, kws),
+                lise: hasLise(it), unk: unknownEdu(it), bit: bit, bas: bas,
+                expired: !!(bit && bit.getTime() < now) };
+      o.st = status(o, now);
+      return o;
     });
     rows.sort(function (a, b) {
       if (a.expired !== b.expired) return a.expired ? 1 : -1;
@@ -205,6 +300,7 @@
       " ilanda lise düzeyi pozisyon var" +
       (unkCount ? " · " + unkCount + " ilanın eğitim şartı okunamadı" : "");
     document.title = (newCount ? "(" + newCount + ") " : "") + "Kariyer Kapısı İlan Takibi";
+    renderAlerts(shown, now);
 
     if (!shown.length) {
       var e = document.createElement("div");
@@ -226,6 +322,17 @@
         b.textContent = "YENİ";
         t.appendChild(b);
       }
+      function addBadge(text, cls) {
+        var bd = document.createElement("span");
+        bd.className = "badge " + cls;
+        bd.textContent = text;
+        t.appendChild(bd);
+      }
+      if (r.st.urgent) addBadge("SON 24 SAAT", "b-urgent");
+      else if (r.st.soon) addBadge("SÜRESİ YAKLAŞIYOR", "");
+      if (r.st.started) addBadge("BAŞVURU BAŞLADI", "b-start");
+      if (r.st.upcoming) addBadge("YAKINDA BAŞLIYOR", "b-up");
+
       var a = document.createElement("a");
       a.href = r.it.link;
       a.target = "_blank";
@@ -250,9 +357,9 @@
         else due += " (" + days + " gün kaldı)";
         addSub(due, "due" + (!r.expired && days <= 2 ? " soon" : ""));
       }
+      if (r.st.upcoming && r.bas) addSub("Başvuru başlıyor: " + fmt(r.bas));
+      else if (r.bas && !r.expired) addSub("Başvuru başladı: " + fmt(r.bas));
       if (r.it.category) addSub(r.it.category);
-      var pub = new Date(r.it.pubDate);
-      if (!isNaN(pub)) addSub("Yayın: " + fmt(pub));
       var fs = new Date(r.it.first_seen);
       if (!isNaN(fs)) addSub("Sisteme düştü: " + ago(now - fs));
       card.appendChild(s);
