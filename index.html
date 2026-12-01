@@ -83,6 +83,13 @@
   </div>
   <div class="bar">
     <label class="chk strong"><input type="checkbox" id="onlyLise"> Sadece lise düzeyi pozisyon olanlar</label>
+    <label class="chk">Bitiş uyarısı:
+      <select id="soonDays">
+        <option value="1">1 gün kala</option>
+        <option value="3">3 gün kala</option>
+        <option value="7">7 gün kala</option>
+      </select>
+    </label>
     <label class="chk"><input type="checkbox" id="onlyNew"> Sadece yeniler</label>
     <label class="chk"><input type="checkbox" id="onlyHit"> Sadece anahtar kelimeye uyanlar</label>
   </div>
@@ -131,7 +138,8 @@
     return d.toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
   }
   function fmtDay(d) {
-    return d.toLocaleDateString("tr-TR", { day: "numeric", month: "long", weekday: "long" });
+    return d.toLocaleDateString("tr-TR", { day: "numeric", month: "long", weekday: "long" }) +
+           ", saat " + d.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
   }
   function ago(ms) {
     var m = Math.round(ms / 60000);
@@ -163,6 +171,7 @@
   }
 
   var HOUR = 3600000;
+  var soonDays = 3;   // "süresi yaklaşıyor" eşiği (gün), sayfadaki seçimden gelir
 
   function toDate(s) {
     if (!s) return null;
@@ -177,7 +186,7 @@
     if (r.bas && now - r.bas.getTime() <= 48 * HOUR) s.started = true;
     if (r.bit) {
       var left = r.bit.getTime() - now;
-      if (left <= 72 * HOUR) s.soon = true;
+      if (left <= soonDays * 24 * HOUR) s.soon = true;
       if (left <= 24 * HOUR) s.urgent = true;
     }
     return s;
@@ -193,7 +202,7 @@
     var box = document.getElementById("alerts");
     box.textContent = "";
     var groups = [
-      { key: "soon", cls: "a-soon", title: "Süresi yaklaşanlar (3 gün içinde bitiyor)",
+      { key: "soon", cls: "a-soon", title: "Süresi yaklaşanlar (" + soonDays + " gün içinde bitiyor)",
         sort: function (a, b) { return a.bit - b.bit; },
         when: function (r) { return leftText(r.bit.getTime() - now) + " · " + fmt(r.bit); } },
       { key: "started", cls: "a-start", title: "Başvurusu yeni başlayanlar (son 2 gün)",
@@ -299,7 +308,8 @@
       shown.length + " ilan gösteriliyor · " + newCount + " yeni · " + liseCount +
       " ilanda lise düzeyi pozisyon var" +
       (unkCount ? " · " + unkCount + " ilanın eğitim şartı okunamadı" : "");
-    document.title = (newCount ? "(" + newCount + ") " : "") + "Kariyer Kapısı İlan Takibi";
+    var urgentCount = shown.filter(function (r) { return r.st.urgent; }).length;
+    document.title = (urgentCount ? "⏰ " : "") + (newCount ? "(" + newCount + ") " : "") + "Kariyer Kapısı İlan Takibi";
     renderAlerts(shown, now);
 
     if (!shown.length) {
@@ -355,7 +365,7 @@
         if (r.expired) due += " (süresi doldu)";
         else if (days <= 1) due += " (bugün/yarın!)";
         else due += " (" + days + " gün kaldı)";
-        addSub(due, "due" + (!r.expired && days <= 2 ? " soon" : ""));
+        addSub(due, "due" + (r.st.soon ? " soon" : ""));
       }
       if (r.st.upcoming && r.bas) addSub("Başvuru başlıyor: " + fmt(r.bas));
       else if (r.bas && !r.expired) addSub("Başvuru başladı: " + fmt(r.bas));
@@ -424,6 +434,16 @@
   var liseEl = document.getElementById("onlyLise");
   liseEl.checked = lsGet(LISE_KEY) === "1";
   liseEl.addEventListener("change", function () { lsSet(LISE_KEY, liseEl.checked ? "1" : "0"); render(); });
+
+  var soonEl = document.getElementById("soonDays");
+  var savedSoon = parseInt(lsGet("kk_soon_days"), 10);
+  if (savedSoon === 1 || savedSoon === 3 || savedSoon === 7) soonDays = savedSoon;
+  soonEl.value = String(soonDays);
+  soonEl.addEventListener("change", function () {
+    soonDays = parseInt(soonEl.value, 10) || 3;
+    lsSet("kk_soon_days", String(soonDays));
+    render();
+  });
 
   document.getElementById("onlyNew").addEventListener("change", render);
   document.getElementById("onlyHit").addEventListener("change", render);
