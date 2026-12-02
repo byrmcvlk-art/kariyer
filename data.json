@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:48:14Z",
+ "updated": "2026-12-02T14:03:54Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -216,6 +216,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 07 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-06T21:01:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
+   "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Fri, 04 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-02T14:03:54Z",
    "detay_ok": false
   },
   {
