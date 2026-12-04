@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:37:37Z",
+ "updated": "2026-12-04T16:58:28Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -234,6 +234,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 07 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-06T21:01:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PİLOT (UÇAK) ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-04T16:58:28Z",
    "detay_ok": false
   },
   {
