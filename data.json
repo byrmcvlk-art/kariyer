@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:02:49Z",
+ "updated": "2026-12-05T06:23:55Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -261,6 +261,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 07 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-06T21:01:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+   "title": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Sat, 05 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-05T06:23:55Z",
    "detay_ok": false
   },
   {
