@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:46:36Z",
+ "updated": "2026-12-07T07:33:19Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -180,6 +180,15 @@
    "category": "B Grubu Memur",
    "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-14T06:00:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+   "title": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Mon, 07 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-07T07:33:19Z",
    "detay_ok": false
   },
   {
