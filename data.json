@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:29:43Z",
+ "updated": "2026-12-07T18:32:31Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -306,7 +306,40 @@
    "category": "Yurt Dışı Eğitim İlanları",
    "pubDate": "Tue, 01 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-11-30T21:01:00Z",
-   "detay_ok": false
+   "kurum": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
+   "bas": "2026-12-01T00:01:00",
+   "bit": "2027-05-14T23:59:00",
+   "pozisyonlar": [
+    {
+     "baslik": "0-12 AY SÜRELİ YÜKSEK LİSANS EĞİTİMİ",
+     "kontenjan": 2,
+     "iller": [
+      "TÜRKİYE GENELİ"
+     ],
+     "egitim": [],
+     "lise": false
+    },
+    {
+     "baslik": "0-24 AY SÜRELİ YÜKSEK LİSANS EĞİTİMİ",
+     "kontenjan": 2,
+     "iller": [
+      "TÜRKİYE GENELİ"
+     ],
+     "egitim": [],
+     "lise": false
+    },
+    {
+     "baslik": "YURT DIŞI STAJ BAŞVURUSU",
+     "kontenjan": 5,
+     "iller": [
+      "TÜRKİYE GENELİ"
+     ],
+     "egitim": [],
+     "lise": false
+    }
+   ],
+   "lise_sayisi": 0,
+   "detay_ok": true
   }
  ]
 }
