@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:33:19Z",
+ "updated": "2026-12-07T09:28:36Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -255,6 +255,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+   "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Wed, 09 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-07T09:28:36Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
    "title": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
@@ -273,12 +282,30 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
+   "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-07T09:28:36Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
    "title": "SAĞLIK BAKANLIĞI - TEFTİŞ KURULU BAŞKANLIĞI MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0300",
    "first_seen": "2026-12-20T21:00:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "title": "ANKARA KALKINMA AJANSI - Personel Alımı",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Fri, 25 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-07T09:28:36Z",
    "detay_ok": false
   },
   {
