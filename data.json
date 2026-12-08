@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:10:04Z",
+ "updated": "2026-12-08T06:28:09Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -225,6 +225,24 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Sat, 05 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-05T06:23:55Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+   "title": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 08.12.2026 Tarihli Sözleşmeli Personel Alım İlanı",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 08 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-08T06:28:09Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+   "title": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 08 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-08T06:28:09Z",
    "detay_ok": false
   },
   {
