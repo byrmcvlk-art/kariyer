@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:32:59Z",
+ "updated": "2026-12-08T11:59:27Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -291,6 +291,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 3 KİŞİLİK MÜFETTİŞ YARDIMCISI ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 08 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-08T11:59:27Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
    "title": "ANKARA KALKINMA AJANSI - Personel Alımı",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
@@ -340,24 +349,6 @@
    ],
    "lise_sayisi": 0,
    "detay_ok": true
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=202535e6-f485-414e-a477-7bd164896437",
-   "title": "ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=202535e6-f485-414e-a477-7bd164896437",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Tue, 08 Dec 2026 10:00:00 +0300",
-   "first_seen": "2026-12-08T09:07:46Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9",
-   "title": "ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Tue, 08 Dec 2026 10:00:00 +0300",
-   "first_seen": "2026-12-08T09:07:46Z",
-   "detay_ok": false
   }
  ]
 }
