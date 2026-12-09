@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:27:31Z",
+ "updated": "2026-12-09T06:12:08Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -243,6 +243,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Tue, 08 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-08T06:28:09Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+   "title": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 09 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-09T06:12:08Z",
    "detay_ok": false
   },
   {
