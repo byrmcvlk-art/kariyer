@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:00:13Z",
+ "updated": "2026-12-10T20:02:57Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -243,6 +243,24 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 10 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-10T04:00:13Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "title": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "category": "Askeri Personel İlanları",
+   "pubDate": "Wed, 09 Dec 2026 11:02:00 +0300",
+   "first_seen": "2026-12-10T20:02:57Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+   "title": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+   "category": "Askeri Personel İlanları",
+   "pubDate": "Wed, 09 Dec 2026 11:00:00 +0300",
+   "first_seen": "2026-12-10T20:02:57Z",
    "detay_ok": false
   },
   {
