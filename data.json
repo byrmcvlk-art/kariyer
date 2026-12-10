@@ -1,52 +1,7 @@
 {
- "updated": "2026-12-09T12:34:32Z",
+ "updated": "2026-12-10T04:00:13Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd",
-   "title": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ DESTEK PERSONELİ (HİZMETLİ)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4",
-   "title": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) GİRİŞ SINAVI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
-   "title": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=d6665f54-0008-46c3-b9c5-a8eb809e7c42",
-   "title": "GELİR İDARESİ BAŞKANLIĞI - Sözleşmeli Avukat",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d6665f54-0008-46c3-b9c5-a8eb809e7c42",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=fbe6dbe7-e178-4680-8509-e91d11d9e505",
-   "title": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ TEKNİKER GİRİŞ SINAVI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fbe6dbe7-e178-4680-8509-e91d11d9e505",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:00:00Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5",
    "title": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ - 1 ADET SÖZLEŞMELİ BİLİŞİM PERSONEL ALIM İLANI",
@@ -279,6 +234,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 26 Nov 2026 00:01:00 +0300",
    "first_seen": "2026-11-25T21:01:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+   "title": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 10 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-10T04:00:13Z",
    "detay_ok": false
   },
   {
