@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:43:13Z",
+ "updated": "2026-12-14T15:27:53Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -273,12 +273,48 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+   "title": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-14T15:27:53Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
    "title": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 10 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-10T04:00:13Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "title": "MİLLİ SAVUNMA BAKANLIĞI - HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "category": "Askeri Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 11:00:00 +0300",
+   "first_seen": "2026-12-14T15:27:53Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+   "title": "ORMAN GENEL MÜDÜRLÜĞÜ - 2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-14T15:27:53Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+   "title": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-14T15:27:53Z",
    "detay_ok": false
   },
   {
@@ -297,6 +333,15 @@
    "category": "Askeri Personel İlanları",
    "pubDate": "Wed, 09 Dec 2026 11:00:00 +0300",
    "first_seen": "2026-12-10T20:02:57Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+   "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 16 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-14T15:27:53Z",
    "detay_ok": false
   },
   {
