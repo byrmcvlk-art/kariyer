@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-13T08:30:47Z",
+ "updated": "2026-12-14T00:43:13Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
-   "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Fri, 04 Dec 2026 10:00:00 +0300",
-   "first_seen": "2026-12-04T08:31:58Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
    "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
@@ -99,6 +90,15 @@
    "category": "B Grubu Memur",
    "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-14T06:00:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "category": "Engelli İşçi,Eski Hükümlü İşçi",
+   "pubDate": "Mon, 14 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-14T00:43:13Z",
    "detay_ok": false
   },
   {
@@ -225,6 +225,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-11T10:34:48Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "title": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 14 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-14T00:43:13Z",
    "detay_ok": false
   },
   {
