@@ -1,70 +1,7 @@
 {
- "updated": "2026-12-14T15:27:53Z",
+ "updated": "2026-12-15T12:11:01Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
-   "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Fri, 27 Nov 2026 00:01:00 +0300",
-   "first_seen": "2026-11-26T21:01:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
-   "title": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI - 5 Adet Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
-   "category": "A Grubu Memur (Kariyer Meslek)",
-   "pubDate": "Tue, 01 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-01T06:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
-   "title": "ZAFER KALKINMA AJANSI - UZMAN PERSONEL ALIMI (Kasım 2026)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 25 Nov 2026 08:00:00 +0300",
-   "first_seen": "2026-11-25T05:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
-   "title": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI 30.11.2026",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 30 Nov 2026 09:30:00 +0300",
-   "first_seen": "2026-11-30T06:30:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
-   "title": "TÜRKİYE BİLİMLER AKADEMİSİ BAŞKANLIĞI (TÜBA) - 2026 YILI TÜBA UZMANI ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Fri, 04 Dec 2026 10:00:00 +0300",
-   "first_seen": "2026-12-04T08:31:58Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
-   "title": "AVRUPA BİRLİĞİ BAŞKANLIĞI - SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Fri, 27 Nov 2026 10:30:00 +0300",
-   "first_seen": "2026-11-27T07:30:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-   "title": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-02)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 30 Nov 2026 09:00:00 +0300",
-   "first_seen": "2026-11-30T06:00:00Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
    "title": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM - 14 ADET",
@@ -318,6 +255,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+   "title": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4B SÖZLEŞMELİ PERSONEL ALIMII",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 15 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-15T12:11:01Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
    "title": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
@@ -336,12 +282,39 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+   "title": "ADALET BAKANLIĞI - 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 15 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-15T12:11:01Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+   "title": "ADALET BAKANLIĞI - 18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 15 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-15T12:11:01Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
    "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Wed, 16 Dec 2026 00:00:00 +0300",
    "first_seen": "2026-12-14T15:27:53Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+   "title": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Tue, 15 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-15T12:11:01Z",
    "detay_ok": false
   },
   {
