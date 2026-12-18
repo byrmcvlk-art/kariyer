@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:21:46Z",
+ "updated": "2026-12-18T07:03:37Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -477,6 +477,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 24 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-16T17:30:23Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
+   "title": "HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Mon, 04 Jan 2027 08:30:00 +0300",
+   "first_seen": "2026-12-18T07:03:37Z",
    "detay_ok": false
   },
   {
