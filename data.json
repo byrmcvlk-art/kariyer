@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-18T07:03:37Z",
+ "updated": "2026-12-18T14:16:58Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
-   "title": "İÇİŞLERİ BAKANLIĞI - 2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 23 Nov 2026 10:00:00 +0300",
-   "first_seen": "2026-11-23T07:00:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
-   "title": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI - 8 PERSONEL ALIMI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
-   "category": "B Grubu Memur",
-   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-14T06:00:00Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
    "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI",
@@ -165,6 +147,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+   "title": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
+   "pubDate": "Fri, 18 Dec 2026 12:09:00 +0300",
+   "first_seen": "2026-12-18T14:16:58Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
    "title": "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
@@ -246,6 +237,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "title": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
+   "pubDate": "Fri, 18 Dec 2026 15:00:00 +0300",
+   "first_seen": "2026-12-18T14:16:58Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
    "title": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ’NDEN SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI- PSİKOLOG (REKTÖRLÜK)",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
@@ -297,6 +297,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Mon, 14 Dec 2026 10:00:00 +0300",
    "first_seen": "2026-12-17T11:52:59Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+   "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-18T14:16:58Z",
    "detay_ok": false
   },
   {
@@ -486,6 +495,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 04 Jan 2027 08:30:00 +0300",
    "first_seen": "2026-12-18T07:03:37Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+   "title": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 06 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-18T14:16:58Z",
    "detay_ok": false
   },
   {
