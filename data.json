@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-20T20:39:29Z",
+ "updated": "2026-12-21T00:19:19Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
-   "title": "TARIM VE ORMAN BAKANLIĞI - 128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 14 Dec 2026 00:01:00 +0300",
-   "first_seen": "2026-12-12T04:02:26Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
    "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
@@ -246,6 +237,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "category": "İşçi İlanları",
+   "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-21T00:19:19Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
    "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
@@ -408,6 +408,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "title": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ - DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ 4/B SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-21T00:19:19Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
    "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 3 KİŞİLİK MÜFETTİŞ YARDIMCISI ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
@@ -423,6 +432,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 28 Dec 2026 08:30:00 +0300",
    "first_seen": "2026-12-12T04:02:26Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "title": "KÜLTÜR VE TURİZM BAKANLIĞI - KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "category": "İşçi İlanları",
+   "pubDate": "Mon, 28 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-21T00:19:19Z",
    "detay_ok": false
   },
   {
