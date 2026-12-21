@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:19:19Z",
+ "updated": "2026-12-21T06:07:09Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -396,6 +396,24 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0300",
    "first_seen": "2026-12-20T21:00:00Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+   "title": "DEVLET ARŞİVLERİ BAŞKANLIĞI - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI-2",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 21 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-21T06:07:09Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+   "title": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026/2)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+   "category": "B Grubu Memur",
+   "pubDate": "Mon, 21 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-21T06:07:09Z",
    "detay_ok": false
   },
   {
