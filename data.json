@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-21T06:07:09Z",
+ "updated": "2026-12-21T16:00:04Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
-   "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Fri, 04 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-04T06:31:50Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
    "title": "SAVUNMA SANAYİİ BAŞKANLIĞI - PROJE BAZLI SÖZLEŞMELİ PERSONEL ALIMI GİRİŞ SINAVI 2026",
@@ -90,6 +81,15 @@
    "category": "Merkezi Yerleştirme (ÖSYM)",
    "pubDate": "Thu, 17 Dec 2026 17:10:00 +0300",
    "first_seen": "2026-12-17T17:50:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+   "title": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ) - ÖSYM Merkezi Yerleştirme",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
+   "pubDate": "Fri, 18 Dec 2026 16:00:00 +0300",
+   "first_seen": "2026-12-21T16:00:04Z",
    "detay_ok": false
   },
   {
@@ -177,7 +177,7 @@
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
    "title": "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
-   "category": "B Grubu Memur",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
    "pubDate": "Thu, 17 Dec 2026 15:30:00 +0300",
    "first_seen": "2026-12-17T17:50:29Z",
    "detay_ok": false
@@ -243,6 +243,15 @@
    "category": "İşçi İlanları",
    "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-21T00:19:19Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+   "title": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - PERSONEL ALIM İLANI (12 KİŞİLİK)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+   "category": "Sürekli İşçi",
+   "pubDate": "Mon, 21 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-21T16:00:04Z",
    "detay_ok": false
   },
   {
