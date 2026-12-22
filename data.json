@@ -1,34 +1,7 @@
 {
- "updated": "2026-12-22T03:49:59Z",
+ "updated": "2026-12-22T11:15:21Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
-   "title": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Sat, 05 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-05T06:23:55Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
-   "title": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 08.12.2026 Tarihli Sözleşmeli Personel Alım İlanı",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Tue, 08 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-08T06:28:09Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
-   "title": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Tue, 08 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-08T06:28:09Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
    "title": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
@@ -135,6 +108,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 17 Dec 2026 10:00:00 +0300",
    "first_seen": "2026-12-17T11:52:59Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
+   "pubDate": "Tue, 22 Dec 2026 10:00:00 +0300",
+   "first_seen": "2026-12-22T11:15:21Z",
    "detay_ok": false
   },
   {
@@ -270,6 +252,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 10 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-10T04:00:13Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+   "title": "SAĞLIK BAKANLIĞI - T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+   "category": "Sürekli İşçi",
+   "pubDate": "Tue, 22 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-22T11:15:21Z",
    "detay_ok": false
   },
   {
