@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:38:59Z",
+ "updated": "2026-12-24T11:18:12Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -354,6 +354,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+   "title": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI - Çevre ve Şehircilik Uzman Yardımcılığı  Alım İlanı",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Thu, 24 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-24T11:18:12Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
    "title": "DEVLET ARŞİVLERİ BAŞKANLIĞI - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI-2",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
@@ -396,6 +405,24 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Wed, 23 Dec 2026 09:00:00 +0300",
    "first_seen": "2026-12-23T11:18:57Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+   "title": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN SÖZLEŞMELİ PERSONEL (4/B) ALIM İLANI-24.12.2026",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 24 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-24T11:18:12Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=00fb26ce-7d8c-49e6-8e0a-27d8e524066d",
+   "title": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=00fb26ce-7d8c-49e6-8e0a-27d8e524066d",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 24 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-24T11:18:12Z",
    "detay_ok": false
   },
   {
