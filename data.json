@@ -1,52 +1,7 @@
 {
- "updated": "2026-12-25T10:13:32Z",
+ "updated": "2026-12-25T22:07:11Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-   "title": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 02 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-02T06:05:35Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "title": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Thu, 26 Nov 2026 00:01:00 +0300",
-   "first_seen": "2026-11-25T21:01:00Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-   "title": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 14 Dec 2026 00:00:00 +0300",
-   "first_seen": "2026-12-14T00:43:13Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
-   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
-   "category": "İşçi İlanları",
-   "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
-   "first_seen": "2026-12-21T00:19:19Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
-   "title": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - PERSONEL ALIM İLANI (12 KİŞİLİK)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
-   "category": "Sürekli İşçi",
-   "pubDate": "Mon, 21 Dec 2026 00:00:00 +0300",
-   "first_seen": "2026-12-21T16:00:04Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
    "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
@@ -264,6 +219,24 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+   "title": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - DHMİ - STAJYER HAVA TRAFİK KONTROLÖRÜ VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALIM İLANI (ARALIK 2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 30 Dec 2026 08:30:00 +0300",
+   "first_seen": "2026-12-25T22:07:11Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+   "title": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ARFF MEMURU ALIM İLANI (2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 30 Dec 2026 08:30:00 +0300",
+   "first_seen": "2026-12-25T22:07:11Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
    "title": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN SÖZLEŞMELİ PERSONEL (4/B) ALIM İLANI-24.12.2026",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
@@ -360,6 +333,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Wed, 06 Jan 2027 00:01:00 +0300",
    "first_seen": "2026-12-18T14:16:58Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+   "title": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI - İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+   "category": "B Grubu Memur",
+   "pubDate": "Mon, 01 Feb 2027 08:00:00 +0300",
+   "first_seen": "2026-12-25T22:07:11Z",
    "detay_ok": false
   },
   {
