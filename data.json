@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-28T02:19:13Z",
+ "updated": "2026-12-28T10:13:32Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-   "title": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-14T15:27:53Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-   "title": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Thu, 10 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-10T04:00:13Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
    "title": "SAĞLIK BAKANLIĞI - T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI",
@@ -192,6 +174,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=9758d0b6-8dd1-4173-8648-1ca2ea23c417",
+   "title": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - 96 KİŞİLİK PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9758d0b6-8dd1-4173-8648-1ca2ea23c417",
+   "category": "Sürekli İşçi",
+   "pubDate": "Mon, 28 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-28T10:13:32Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
    "title": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
@@ -273,6 +264,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "title": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (28.12.2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 28 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-28T10:13:32Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
    "title": "KÜLTÜR VE TURİZM BAKANLIĞI - KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
@@ -291,12 +291,30 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "title": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI İLANI 2026/02",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 28 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-28T10:13:32Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
    "title": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Thu, 24 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-16T17:30:23Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cbb239f-7191-4526-b991-bb7c2d98dd19",
+   "title": "VAKIFLAR GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cbb239f-7191-4526-b991-bb7c2d98dd19",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Mon, 28 Dec 2026 08:30:00 +0300",
+   "first_seen": "2026-12-28T10:13:32Z",
    "detay_ok": false
   },
   {
