@@ -1,34 +1,7 @@
 {
- "updated": "2026-12-28T10:13:32Z",
+ "updated": "2026-12-28T21:02:50Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
-   "title": "SAĞLIK BAKANLIĞI - T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
-   "category": "Sürekli İşçi",
-   "pubDate": "Tue, 22 Dec 2026 08:00:00 +0300",
-   "first_seen": "2026-12-22T11:15:21Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-   "title": "MİLLİ SAVUNMA BAKANLIĞI - HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-   "category": "Askeri Personel İlanları",
-   "pubDate": "Mon, 14 Dec 2026 11:00:00 +0300",
-   "first_seen": "2026-12-14T15:27:53Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-   "title": "ORMAN GENEL MÜDÜRLÜĞÜ - 2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Mon, 14 Dec 2026 00:01:00 +0300",
-   "first_seen": "2026-12-14T15:27:53Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
    "title": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
@@ -288,6 +261,15 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Fri, 25 Dec 2026 08:00:00 +0300",
    "first_seen": "2026-12-07T09:28:36Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+   "title": "ADALET BAKANLIĞI - 2026 Yılı Açıktan İcra Müdür ve İcra Müdür Yardımcılığı Yazılı Sınav Sonuçları ve Belge Teslimine İlişkin Duyuru",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+   "category": "Belge Başvurusu İlanları",
+   "pubDate": "Tue, 29 Dec 2026 00:01:00 +0300",
+   "first_seen": "2026-12-28T21:02:50Z",
    "detay_ok": false
   },
   {
