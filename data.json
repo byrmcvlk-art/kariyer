@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:29:38Z",
+ "updated": "2026-12-30T08:33:01Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -147,6 +147,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=fff457d4-87c4-4ed0-9c04-737e93bf86e5",
+   "title": "SAĞLIK BAKANLIĞI - MERKEZ VE TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE  29.061 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fff457d4-87c4-4ed0-9c04-737e93bf86e5",
+   "category": "Merkezi Yerleştirme (ÖSYM)",
+   "pubDate": "Wed, 30 Dec 2026 10:01:00 +0300",
+   "first_seen": "2026-12-30T08:33:01Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
    "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 3 KİŞİLİK MÜFETTİŞ YARDIMCISI ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
@@ -237,6 +246,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
+   "title": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2026/2 Sözleşmeli Personel Alım İlanı",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Wed, 30 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-30T08:33:01Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
    "title": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
@@ -273,12 +291,30 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "title": "TİCARET BAKANLIĞI - PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "category": "B Grubu Memur,Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 11 Jan 2027 10:00:00 +0300",
+   "first_seen": "2026-12-30T08:33:01Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
    "title": "HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 11 Jan 2027 09:00:00 +0300",
    "first_seen": "2026-12-29T20:21:21Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cdaa658-b53e-4a17-999e-c724bfa01b31",
+   "title": "MİLLİ SAVUNMA BAKANLIĞI - MİLLÎ SAVUNMA BAKANLIĞI,GENELKURMAY BAŞKANLIĞI VE KUVVET KOMUTANLIKLARINA UZMAN YARDIMCISI TEMİNİ",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cdaa658-b53e-4a17-999e-c724bfa01b31",
+   "category": "Askeri Personel İlanları",
+   "pubDate": "Wed, 30 Dec 2026 10:30:00 +0300",
+   "first_seen": "2026-12-30T08:33:01Z",
    "detay_ok": false
   },
   {
