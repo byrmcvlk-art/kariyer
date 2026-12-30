@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:33:01Z",
+ "updated": "2026-12-30T16:54:29Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -279,6 +279,60 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Mon, 04 Jan 2027 08:30:00 +0300",
    "first_seen": "2026-12-18T07:03:37Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU AVUKAT İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU PSİKOLOG ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU MÜTERCİM ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "category": "B Grubu Memur",
+   "pubDate": "Sat, 09 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T16:54:29Z",
    "detay_ok": false
   },
   {
