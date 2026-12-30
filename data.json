@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-30T16:54:29Z",
+ "updated": "2026-12-30T22:43:03Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Wed, 16 Dec 2026 00:00:00 +0300",
-   "first_seen": "2026-12-14T15:27:53Z",
-   "detay_ok": false
-  },
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
-   "title": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
-   "category": "Sözleşmeli Personel İlanları",
-   "pubDate": "Tue, 15 Dec 2026 08:00:00 +0300",
-   "first_seen": "2026-12-15T12:11:01Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
    "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
@@ -273,6 +255,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "title": "DANIŞTAY BAŞKANLIĞI - 2027 YILI KADROLU PERSONEL ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "category": "B Grubu Memur",
+   "pubDate": "Mon, 04 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T22:43:03Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
    "title": "HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027)",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
@@ -363,6 +354,15 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "title": "TÜRK PATENT VE MARKA KURUMU - TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Thu, 31 Dec 2026 00:00:00 +0300",
+   "first_seen": "2026-12-30T22:43:03Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cdaa658-b53e-4a17-999e-c724bfa01b31",
    "title": "MİLLİ SAVUNMA BAKANLIĞI - MİLLÎ SAVUNMA BAKANLIĞI,GENELKURMAY BAŞKANLIĞI VE KUVVET KOMUTANLIKLARINA UZMAN YARDIMCISI TEMİNİ",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cdaa658-b53e-4a17-999e-c724bfa01b31",
@@ -378,6 +378,15 @@
    "category": "B Grubu Memur",
    "pubDate": "Mon, 01 Feb 2027 08:00:00 +0300",
    "first_seen": "2026-12-25T22:07:11Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+   "title": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - TİKA UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Mon, 04 Jan 2027 00:01:00 +0300",
+   "first_seen": "2026-12-30T22:43:03Z",
    "detay_ok": false
   },
   {
