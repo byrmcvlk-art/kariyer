@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:31:57Z",
+ "updated": "2026-12-31T12:03:32Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
   {
@@ -72,6 +72,24 @@
    "category": "Sözleşmeli Personel İlanları",
    "pubDate": "Mon, 21 Dec 2026 00:01:00 +0300",
    "first_seen": "2026-12-21T00:19:19Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - 51 ESKİ HÜKÜMLÜ İŞÇİ ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0049c926-b157-4de8-a0ee-d05e0a5a4c34",
+   "category": "İşçi İlanları,Eski Hükümlü İşçi",
+   "pubDate": "Thu, 31 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
+   "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - 171 TREN MAKİNİST İŞÇİSİ ALIMI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4e0b7a81-a518-4755-abcc-3200b15d29fd",
+   "category": "İşçi İlanları,Sürekli İşçi",
+   "pubDate": "Thu, 31 Dec 2026 08:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
    "detay_ok": false
   },
   {
@@ -237,6 +255,42 @@
    "detay_ok": false
   },
   {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=c56faba8-99e5-4a04-91f4-038109fffa76",
+   "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ - DOĞA KORUMA VE MİLLİ PARKLAR UZMAN YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=c56faba8-99e5-4a04-91f4-038109fffa76",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Thu, 31 Dec 2026 10:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0d6ab5f4-7e97-4d13-8b22-227d6252c875",
+   "title": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0d6ab5f4-7e97-4d13-8b22-227d6252c875",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 31 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=7aba7c6d-f65a-498f-be6c-a8b72c61ff89",
+   "title": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 5 SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-03)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7aba7c6d-f65a-498f-be6c-a8b72c61ff89",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 31 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=eed1c3f8-43dd-477d-855c-6f6df55e0e2c",
+   "title": "İZMİR DEMOKRASİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - S2026/4 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=eed1c3f8-43dd-477d-855c-6f6df55e0e2c",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Thu, 31 Dec 2026 09:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
+   "detay_ok": false
+  },
+  {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
    "title": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
@@ -360,6 +414,15 @@
    "category": "A Grubu Memur (Kariyer Meslek)",
    "pubDate": "Thu, 31 Dec 2026 00:00:00 +0300",
    "first_seen": "2026-12-30T22:43:03Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb835d8a-b938-443a-a2ef-8e264ccfe735",
+   "title": "MİLLİ SARAYLAR İDARESİ BAŞKANLIĞI - MİLLİ SARAYLAR UZMAN YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb835d8a-b938-443a-a2ef-8e264ccfe735",
+   "category": "A Grubu Memur (Kariyer Meslek)",
+   "pubDate": "Thu, 31 Dec 2026 10:00:00 +0300",
+   "first_seen": "2026-12-31T12:03:32Z",
    "detay_ok": false
   },
   {
