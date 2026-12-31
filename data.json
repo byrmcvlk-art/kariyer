@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-31T12:03:32Z",
+ "updated": "2026-12-31T20:06:34Z",
  "feed": "https://kariyerkapisi.gov.tr/RSS",
  "items": [
-  {
-   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
-   "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
-   "category": "A Grubu Memur (Kariyer Meslek)",
-   "pubDate": "Mon, 14 Dec 2026 09:00:00 +0300",
-   "first_seen": "2026-12-07T09:28:36Z",
-   "detay_ok": false
-  },
   {
    "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
    "title": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI",
@@ -441,6 +432,15 @@
    "category": "B Grubu Memur",
    "pubDate": "Mon, 01 Feb 2027 08:00:00 +0300",
    "first_seen": "2026-12-25T22:07:11Z",
+   "detay_ok": false
+  },
+  {
+   "guid": "https://kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+   "title": "GÜNEY EGE KALKINMA AJANSI (GEKA) - GÜNEY EGE KALKINMA AJANSI (GEKA) - PERSONEL ALIM İLANI (3 UZMAN PERSONEL)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+   "category": "Sözleşmeli Personel İlanları",
+   "pubDate": "Mon, 01 Feb 2027 00:00:00 +0300",
+   "first_seen": "2026-12-31T20:06:34Z",
    "detay_ok": false
   },
   {
